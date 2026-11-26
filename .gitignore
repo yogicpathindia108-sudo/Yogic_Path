@@ -14,9 +14,9 @@ __pycache__/
 
 # Next.js Build Output
 .next/
-out/
-build/
-dist/
+/out/
+/build/
+/dist/
 
 # SQLite Database (optional - keep local)
 backend/yogicpath.db
